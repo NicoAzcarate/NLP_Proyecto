@@ -1,0 +1,2 @@
+use_splits,ngram_range,min_df,max_df,max_features,lowercase,n_docs_train,n_docs_dev,n_docs_test,n_terms
+True,"(1, 2)",5,0.95,,True,42000,9000,9000,69449

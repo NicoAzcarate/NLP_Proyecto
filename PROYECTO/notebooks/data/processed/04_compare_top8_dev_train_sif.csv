@@ -1,0 +1,17 @@
+split,rank,score,doc_id,category,text_clean
+dev,1,0.4968313,Electronics:8f4e0b08c2f94a394b2c8ed6cff3cdead8035668,Electronics,"This charging cord works well. It charges fast, and it seems very sturdy. I'm happy with it, and I recommend it."
+dev,2,0.4886583,Electronics:9cdddb3043c94120f5d5f2d65cd931d3bae3c83d,Electronics,Really great speaker! Battery lasts! Really great purchase.
+dev,3,0.45464873,Electronics:b6509c77d33a40733ca3d23823eab87695eee0ba,Electronics,"These work great. The sound is great, price is good, easy to use and I really like how it tells you the battery life."
+dev,4,0.4499777,Electronics:8fe80cd2d1cdefcc26c9ad255d5e80121e85d686,Electronics,Great sound and battery last
+dev,5,0.44725394,Electronics:584289bf79620ed02707d3615a3fa682bedc0cea,Electronics,I love the extra battery life out of these.
+dev,6,0.44517922,Electronics:84307de8c5e7555041778d990280f1999eeffdb1,Electronics,"Great chargers, I highly recommend"
+dev,7,0.4421699,Electronics:3b7b26105df2866159e4b4b32a1946377130e133,Electronics,Love this charger. Charges low battery within 30 minutes. No need to leave phone plug in for long periods. Equal to iPhone 11pro charges
+dev,8,0.44207472,Electronics:c7d43988fcfc07210392266f8af5c587671a07b8,Electronics,This laptop runs fast. It does everything I want it to. The touch screen is very responsive and accurate. The battery life is adequate.
+train,1,0.5208217,Electronics:03efb1d9ac257762a877f44020622047e04f8dff,Electronics,"Great sound, easy connectivity, long-lasting battery."
+train,2,0.5107949,Electronics:b576f3d00819a0de90d4d9bc783451e960c73a7d,Electronics,Easy to function Battery life is great
+train,3,0.51011276,Electronics:22493a80f7a8803037b36a004b1c5334fc3957b6,Electronics,"Excellent, sturdy & works well. I hope this last a long time. Cause it sure is made & feels very reliable. I would highly recommend. I have an Anker phone charger. I use it when power goes out. I have learned that Anker is an Excellent product."
+train,4,0.50897825,Electronics:d3bfaddf65daf7a759890cfc63537fb6ba37178c,Electronics,This quick charger is the right length. It charged my cell phone very fast. Would greatly recommend this product.
+train,5,0.5062607,Electronics:985ab374094c5e93070f5287b628c967375aabb6,Electronics,Great battery
+train,6,0.4999181,Electronics:a8f1897e2a9d547f3bdc065405f15faf82172046,Electronics,"Love it. Great product. Fast processor, clear screen, long battery life"
+train,7,0.48692024,Electronics:4eb56dcfb492a78392dbd330a396867f3e90ec72,Electronics,"I love this Bluetooth. I use it everyday for work. Connects to my phone perfectly, sound quality is great, holds solid charge. No complaints, would recommend and order again!"
+train,8,0.47762144,Electronics:c335c299db99f5c63b115b554fac610b6f24cfce,Electronics,"It works, it charged. Good replacement battery."

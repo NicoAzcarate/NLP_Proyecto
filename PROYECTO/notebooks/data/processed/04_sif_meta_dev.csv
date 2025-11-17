@@ -1,0 +1,2 @@
+split,n_docs,dim,sif_a,w2v_dim
+dev,9000,100,0.001,100
